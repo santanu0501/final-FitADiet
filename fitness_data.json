@@ -1,0 +1,22 @@
+{
+  "workout_data": [
+    {
+      "id": 1,
+      "date": "2025-10-27",
+      "exercise": "Cycling",
+      "duration": 60.0,
+      "weight": 60.0,
+      "calories": 288.0
+    }
+  ],
+  "meal_data": [
+    {
+      "id": 1,
+      "date": "2025-10-27",
+      "food": "Apple",
+      "quantity": 100.0,
+      "calories": 52.0
+    }
+  ],
+  "weight_data": []
+}
